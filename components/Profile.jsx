@@ -46,7 +46,7 @@ const Profile = () => {
             </p>
             <div className="flex flex-wrap items-center gap-2 text-zinc-700 dark:text-zinc-300">
               <a
-                href=""
+                href="https://www.linkedin.com/in/roshan-sahu-72b91b371/"
                 target="_blank"
                 className="flex items-center gap-0.5 text-sm transition-all duration-200 ease-in-out hover:scale-105 dark:hover:text-white"
               >
